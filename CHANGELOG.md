@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.4](https://github.com/david-grosskost/suitecrm-ext-french-company-fields/compare/v0.2.3...v0.2.4) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** update suitecrm-devkit to 0.39 ([#24](https://github.com/david-grosskost/suitecrm-ext-french-company-fields/issues/24)) ([03d7ff9](https://github.com/david-grosskost/suitecrm-ext-french-company-fields/commit/03d7ff9d39a2e3c90939ab2b701bad0565cbfb49))
+
 ## [0.2.3](https://github.com/david-grosskost/suitecrm-ext-french-company-fields/compare/v0.2.2...v0.2.3) (2026-11-25)
 
 
